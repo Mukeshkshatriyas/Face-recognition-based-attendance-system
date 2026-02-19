@@ -15,15 +15,12 @@ FEATURES:
 4) Creates a new CSV file everyday for attendance and marks attendance with proper date and time.
 5) Displays live attendance updates for the day on the main screen in tabular format with Id, name, date and time.
 
-### For more information:
-https://machinelearningprojects.net/face-recognition-based-attendance-system/
-
 # SCREENSHOTS
-MAIN SCREEN:
-![Screenshot (9)](https://user-images.githubusercontent.com/37211676/58502148-97ec2a00-81a3-11e9-963e-674b9c3e05dc.png)
+<img width="1689" height="1021" alt="Screenshot 2026-02-19 173643" src="https://github.com/user-attachments/assets/2f71fe5e-cb33-4b03-b78d-0c49fbd9ade3" />
+<img width="986" height="408" alt="Screenshot 2026-02-19 174506" src="https://github.com/user-attachments/assets/33eb0e2f-c26c-4711-ac52-b85ec1ff76c3" />
+<img width="1860" height="636" alt="Screenshot 2026-02-19 174413" src="https://github.com/user-attachments/assets/b6929406-cf4f-4b06-9005-d0d946152763" />
+<img width="1600" height="979" alt="Screenshot 2026-02-19 174110" src="https://github.com/user-attachments/assets/a9472507-f9f1-4ceb-aa7e-142c0467160e" />
 
-HELP OPTION IN MENUBAR:
-![Screenshot (12)](https://user-images.githubusercontent.com/37211676/58502152-991d5700-81a3-11e9-861a-9115526010c2.png)
 
-CHANGE PASSWORD OPTION:
-![Screenshot (13)](https://user-images.githubusercontent.com/37211676/58502146-97539380-81a3-11e9-8536-0c68160ecc55.png)
+
+
